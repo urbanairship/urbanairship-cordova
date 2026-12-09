@@ -1,12 +1,12 @@
 # Cordova Plugin Changelog
 
-## Version 20.1.0 - November 16, 2026
+## Version 20.1.0 - December 8, 2026
 
-Minor release that updates the Android and iOS SDKs to 21.2.0, which fixes reporting for Scenes launched from a push, and reduces Android startup work.
+Minor release that updates the Android and iOS SDKs to 21.3.0, which fixes reporting for Scenes launched from a push and several Scene, In-App Automation, and Message Center issues, and reduces Android startup work.
 
 ### Changes
-- Updated Android SDK to [21.2.0](https://github.com/urbanairship/android-library/releases/tag/21.2.0)
-- Updated iOS SDK to [21.2.0](https://github.com/urbanairship/ios-library/releases/tag/21.2.0)
+- Updated Android SDK to [21.3.0](https://github.com/urbanairship/android-library/releases/tag/21.3.0)
+- Updated iOS SDK to [21.3.0](https://github.com/urbanairship/ios-library/releases/tag/21.3.0)
 - Reduced repeated work on Android before Airship takes off, which could contribute to ANRs
 
 
