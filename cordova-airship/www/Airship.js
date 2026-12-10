@@ -555,7 +555,7 @@ airship.privacyManager.getEnabledFeatures = function (success, failure) {
 
 airship.messageCenter.getUnreadCount = function (success, failure) {
     argscheck.checkArgs('fF', 'Airship.messageCenter.getUnreadCount', arguments)
-    perform("messageCenter#getUnreadCount", null, success, failure)
+    perform("messageCenter#getUnreadMessageCount", null, success, failure)
 }
 
 airship.messageCenter.getMessages = function (success, failure) {
@@ -623,7 +623,7 @@ airship.preferenceCenter.getConfig = function (preferenceCenterId, success, fail
 
 airship.preferenceCenter.setAutoLaunchDefaultPreferenceCenter = function (preferenceCenterId, autoLaunch, success, failure) {
     argscheck.checkArgs('s*FF', 'Airship.preferenceCenter.setAutoLaunchDefaultPreferenceCenter', arguments)
-    perform("preferenceCenter#setAutoLaunchDefaultPreferenceCenter", [preferenceCenterId, !!autoLaunch], success, failure)
+    perform("preferenceCenter#setAutoLaunchPreferenceCenter", [preferenceCenterId, !!autoLaunch], success, failure)
 }
 
 airship.preferenceCenter.onDisplay = function (callback) {
@@ -720,7 +720,7 @@ airship.locale.clearLocaleOverride = function (success, failure) {
 
 airship.locale.getLocale = function (success, failure) {
     argscheck.checkArgs('fF', 'Airship.locale.getLocale', arguments)
-    perform("locale#getLocale", null, success, failure)
+    perform("locale#getCurrentLocale", null, success, failure)
 }
 
 // Live Activity Manager (iOS)
