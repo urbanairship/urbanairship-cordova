@@ -1618,7 +1618,7 @@ export interface AirshipPushAndroid {
      * @param success Success callback.
      * @param error Error callback.
      */
-    setForegroundNotificationsEnabled(
+    isForegroundNotificationsEnabled(
         success: (enabled: boolean) => void,
         error?: (err: string) => void
     ): void
@@ -2205,7 +2205,7 @@ export interface AirshipChannel {
      * @param success Success callback.
      * @param error Error callback.
      */
-    public waitForChannelId(
+    waitForChannelId(
         success: (channelId: string) => void,
         error?: (err: string) => void
     ): void
