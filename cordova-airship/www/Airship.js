@@ -685,7 +685,7 @@ airship.featureFlagManager.onStatusChanged = function (callback) {
 /// In App
 
 airship.inApp.setPaused = function (paused, success, failure) {
-    argscheck.checkArgs('sFF', 'Airship.inApp.setPaused', arguments)
+    argscheck.checkArgs('*FF', 'Airship.inApp.setPaused', arguments)
     perform("inApp#setPaused", !!paused, success, failure)
 }
 
@@ -700,10 +700,13 @@ airship.inApp.setDisplayInterval = function (interval, success, failure) {
     perform("inApp#setDisplayInterval", interval, success, failure)
 }
 
-airship.privacyManager.getDisplayInterval = function (success, failure) {
+airship.inApp.getDisplayInterval = function (success, failure) {
     argscheck.checkArgs('fF', 'Airship.inApp.getDisplayInterval', arguments)
     perform("inApp#getDisplayInterval", null, success, failure)
 }
+
+// Previously only defined here; kept so existing callers keep working.
+airship.privacyManager.getDisplayInterval = airship.inApp.getDisplayInterval
 
 /// Locale
 
