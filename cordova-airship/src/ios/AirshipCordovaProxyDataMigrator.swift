@@ -113,7 +113,7 @@ struct AirshipCordovaProxyDataMigrator {
                key.hasSuffix(Self.autoLaunchPreferenceCenterSuffix)
             {
                 var preferenceCenterID = String(
-                    key.dropFirst("Self.autoLaunchPreferenceCenterPrefix".count)
+                    key.dropFirst(Self.autoLaunchPreferenceCenterPrefix.count)
                 )
 
                 preferenceCenterID = String(
@@ -122,7 +122,7 @@ struct AirshipCordovaProxyDataMigrator {
 
                 store.setAutoLaunchPreferenceCenter(
                     preferenceCenterID,
-                    autoLaunch: defaults.bool(forKey: key)
+                    autoLaunch: !defaults.bool(forKey: key)
                 )
 
                 defaults.removeObject(
